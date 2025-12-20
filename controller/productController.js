@@ -1,6 +1,6 @@
 const Product = require('../models/productModel');
 
-// GET all products
+// GET all products;;
 const getProducts = async (req, res) => {
   try {
     const allProducts = await Product.find();
@@ -23,7 +23,7 @@ const getProducts = async (req, res) => {
   }
 };
 
-// CREATE product
+// CREATE product;;
 const createProduct = async (req, res) => {
   try {
     const { name, price, description, category } = req.body;
