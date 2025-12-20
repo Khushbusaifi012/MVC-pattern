@@ -49,6 +49,7 @@ const createProduct = async (req, res) => {
   }
 };
 
+//update a product
 
 
 module.exports = {
